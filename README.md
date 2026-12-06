@@ -106,6 +106,16 @@ Most software platforms stop working when venue internet drops and charge recurr
 
 ---
 
+## R&D & Personal Projects
+
+Beyond our commercial releases, we maintain a curated public showcase of **21 personal engineering builds** spanning Edge AI, Computer Vision, IoT Hardware, Full-Stack Web, Desktop Systems, and Robotics:
+
+- **[Personal Projects Portfolio (21 Builds) ->](https://github.com/ba1z3r-studio/Personal-Projects)**
+  - **Flagship Spotlights:** [AnimalVision (Fine-Tuned 10-Class MobileNetV2)](https://github.com/ba1z3r-studio/Personal-Projects/blob/main/projects/animalvision.md) · [DimLight (Raspberry Pi 4B + TFLite + Arduino AC Dimmer)](https://github.com/ba1z3r-studio/Personal-Projects/blob/main/projects/dimlight-smartlight.md)
+  - **Categories:** [AI, NLP & Analytics](https://github.com/ba1z3r-studio/Personal-Projects/blob/main/projects/ai-nlp-research.md) · [Full-Stack Web Apps](https://github.com/ba1z3r-studio/Personal-Projects/blob/main/projects/web-applications.md) · [Desktop & Systems](https://github.com/ba1z3r-studio/Personal-Projects/blob/main/projects/desktop-systems.md) · [Robotics, IoT & Foundations](https://github.com/ba1z3r-studio/Personal-Projects/blob/main/projects/robotics-iot-foundations.md)
+
+---
+
 ## Services & Engagement Models
 
 | Engagement Model | How It Works |
