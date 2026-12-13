@@ -48,71 +48,15 @@ Most software platforms stop working when venue internet drops and charge recurr
 
 ---
 
-## Featured Product Portfolio
+## Public Open-Source Release
 
-<table>
-  <thead>
-    <tr>
-      <th width="50%" align="center">CAS: College Attendance System</th>
-      <th width="50%" align="center">BananaAI: Variety &amp; Ripeness Intelligence</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center">
-        <a href="https://github.com/ba1z3r-studio/CAS-Showcase">
-          <img src="assets/cas-preview.png" alt="CAS Server Admin Panel Live Dashboard" width="100%">
-        </a><br><br>
-        <img alt="Status: Testing Phase (Pricing Not Final)" src="https://img.shields.io/badge/Status-Testing%20Phase%20(Pricing%20Not%20Final)-EA580C?style=flat-square">
-        <img alt="Model: One-Time Perpetual v1.x" src="https://img.shields.io/badge/Model-One--Time%20Perpetual%20(v1.x)-0A0A0A?style=flat-square">
-      </td>
-      <td align="center">
-        <a href="https://github.com/ba1z3r-studio/BananaAI-Showcase">
-          <img src="assets/bananaai-preview.png" alt="BananaAI Live Desktop Dashboard" width="100%">
-        </a><br><br>
-        <img alt="Tests: 114/114 Passing" src="https://img.shields.io/badge/Verified-114%2F114%20Tests%20Passing-15803D?style=flat-square">
-        <img alt="Availability: Source-Code Buyout AS-IS" src="https://img.shields.io/badge/Availability-Source--Code%20Buyout%20(AS--IS)-EA580C?style=flat-square">
-      </td>
-    </tr>
-    <tr>
-      <td valign="top">
-        A 100% offline, zero-internet campus attendance suite spanning <strong>3 coordinated applications</strong>: Windows Server Admin Panel, Windows Laptop Recorder GUI, and Android NFC Recorder (<code>13.56 MHz</code> NFC + Temporary Digital QR + SHA-256 audit log + semester clearance <code>.xlsx</code>).
-      </td>
-      <td valign="top">
-        A completed <code>.NET 10</code> Windows desktop application for Philippine banana variety classification (<strong>Cavendish, Lakatan, Latundan, Saba</strong>), peel ripeness tracking, batch history, and quality reporting. Backed by local SQLite, per-user Windows DPAPI key protection, and <code>114/114</code> passing tests.
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <strong><a href="https://github.com/ba1z3r-studio/CAS-Showcase">Explore CAS Showcase -></a></strong><br>
-        <sub>
-          <a href="https://github.com/ba1z3r-studio/CAS-Showcase/blob/main/platforms/server-admin-panel.md">Server (14 screens)</a> ·
-          <a href="https://github.com/ba1z3r-studio/CAS-Showcase/blob/main/platforms/laptop-recorder.md">Laptop (5 screens)</a> ·
-          <a href="https://github.com/ba1z3r-studio/CAS-Showcase/blob/main/platforms/android-nfc-recorder.md">Android (7 screens)</a>
-        </sub>
-      </td>
-      <td align="center">
-        <strong><a href="https://github.com/ba1z3r-studio/BananaAI-Showcase">Explore BananaAI Showcase -></a></strong><br>
-        <sub>
-          <a href="https://github.com/ba1z3r-studio/BananaAI-Showcase/blob/main/modules/ai-analysis-and-tracking.md">Live App Tour (9 screens)</a> ·
-          <a href="https://github.com/ba1z3r-studio/BananaAI-Showcase/blob/main/modules/desktop-architecture-and-security.md">Architecture &amp; Buyout</a>
-        </sub>
-      </td>
-    </tr>
-  </tbody>
-</table>
+### [Antigravity Quota Monitor (`AgyQuotaMonitor`)](https://github.com/ba1z3r-studio/AgyQuotaMonitor)
 
-*(All product showcases present verified application screenshots and technical specifications. Source code and compiled binaries remain private and proprietary.)*
+A lightweight Windows 10 / 11 (`.NET 10`) taskbar tray meter for checking Antigravity **5-hour** and **weekly** quota limits in one click.
 
----
-
-## R&D & Personal Projects
-
-Beyond our commercial releases, we maintain a curated public showcase of **21 personal engineering builds** spanning Edge AI, Computer Vision, IoT Hardware, Full-Stack Web, Desktop Systems, and Robotics:
-
-- **[Personal Projects Portfolio (21 Builds) ->](https://github.com/ba1z3r-studio/Personal-Projects)**
-  - **Flagship Spotlights:** [AnimalVision (Fine-Tuned 10-Class MobileNetV2)](https://github.com/ba1z3r-studio/Personal-Projects/blob/main/projects/animalvision.md) · [DimLight (Raspberry Pi 4B + TFLite + Arduino AC Dimmer)](https://github.com/ba1z3r-studio/Personal-Projects/blob/main/projects/dimlight-smartlight.md)
-  - **Categories:** [AI, NLP & Analytics](https://github.com/ba1z3r-studio/Personal-Projects/blob/main/projects/ai-nlp-research.md) · [Full-Stack Web Apps](https://github.com/ba1z3r-studio/Personal-Projects/blob/main/projects/web-applications.md) · [Desktop & Systems](https://github.com/ba1z3r-studio/Personal-Projects/blob/main/projects/desktop-systems.md) · [Robotics, IoT & Foundations](https://github.com/ba1z3r-studio/Personal-Projects/blob/main/projects/robotics-iot-foundations.md)
+- **Quiet tray integration:** Lives in the Windows hidden icons menu (`^`) with a live percentage badge, hover tooltip summary, and Light/Dark theme support.
+- **Simple distribution:** Available as a per-user Windows Setup Installer or a self-contained portable `.zip` ([latest release](https://github.com/ba1z3r-studio/AgyQuotaMonitor/releases/latest)).
+- **Local-only & verified:** Never reads Antigravity credential, cookie, or session files — stores only local preferences and cached snapshots, with VirusTotal-scanned release builds under the MIT License.
 
 ---
 
@@ -120,16 +64,15 @@ Beyond our commercial releases, we maintain a curated public showcase of **21 pe
 
 | Engagement Model | How It Works |
 | :--- | :--- |
-| **Institutional Software Licensing** | One-time perpetual `v1.x` deployments (such as CAS once Campus Pilot testing concludes) for schools, student councils, and local offices. |
-| **Turnkey Source-Code Acquisition** | Complete `AS-IS` codebase buyouts (such as BananaAI) transferred with clean build verification, automated tests, and formal IP assignment. |
+| **Institutional Software Licensing** | One-time perpetual deployments for schools, student organizations, and local offices. |
+| **Turnkey Source-Code Acquisition** | Complete codebase handoffs delivered with clean build verification, automated tests, and formal IP assignment. |
 | **Custom Engineering** | Bespoke Windows `.NET` (WPF / WinForms), Android (Kotlin / Jetpack Compose), and local PostgreSQL / SQLite systems engineered to match your workflow. |
 
 ---
 
 ## Inquiries & Contact
 
-- **CAS Campus Pilot & Institutional Licensing:** Open an inquiry in [CAS-Showcase Issues](https://github.com/ba1z3r-studio/CAS-Showcase/issues)
-- **BananaAI Complete Source-Code Buyout:** Open an inquiry in [BananaAI-Showcase Issues](https://github.com/ba1z3r-studio/BananaAI-Showcase/issues)
+- **AgyQuotaMonitor:** Open an issue or bug report in [AgyQuotaMonitor Issues](https://github.com/ba1z3r-studio/AgyQuotaMonitor/issues)
 - **Custom Projects & Studio Inquiries:** Open an inquiry in [BA1Z3R Digital Studio Issues](https://github.com/ba1z3r-studio/ba1z3r-studio/issues)
 
 ---
