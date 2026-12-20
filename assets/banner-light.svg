@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="BA1Z3R — Solo Systems Architect">
+  <defs>
+    <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F5F7FA"/>
+    </linearGradient>
+    <linearGradient id="blazeLitL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FE741C"/>
+      <stop offset="100%" stop-color="#F85B0E"/>
+    </linearGradient>
+    <linearGradient id="blazeCoreL" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FE741C"/>
+      <stop offset="55%" stop-color="#F84800"/>
+      <stop offset="100%" stop-color="#E33D0B"/>
+    </linearGradient>
+    <linearGradient id="blazeDeepL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E33D0B"/>
+      <stop offset="100%" stop-color="#CB3212"/>
+    </linearGradient>
+    <linearGradient id="blazeBarL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F85B0E"/>
+      <stop offset="50%" stop-color="#FE741C"/>
+      <stop offset="100%" stop-color="#D0D7DE"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Crisp light surface and precision frame -->
+  <rect width="1200" height="300" rx="14" fill="url(#bgLight)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="13" fill="none" stroke="#D0D7DE" stroke-width="2"/>
+
+  <!-- Subtle architectural corner ticks -->
+  <path d="M24,42 V24 H42" fill="none" stroke="#D0D7DE" stroke-width="2"/>
+  <path d="M1158,24 H1176 V42" fill="none" stroke="#F85B0E" stroke-width="2"/>
+  <path d="M24,258 V276 H42" fill="none" stroke="#D0D7DE" stroke-width="2"/>
+  <path d="M1158,276 H1176 V258" fill="none" stroke="#D0D7DE" stroke-width="2"/>
+
+  <!-- Subtle vertical divider -->
+  <line x1="296" y1="36" x2="296" y2="264" stroke="#D0D7DE" stroke-width="1.5"/>
+
+  <!-- BA1Z3R 1|3 -> B Monogram (left slot — obsidian '1' for high light-mode contrast) -->
+  <g transform="translate(160,150) scale(0.195) translate(-1000,-886)">
+    <polygon points="732,400 874,400 874,838 1036,750 706,1080 706,574 604,656 604,528" fill="#0D0E12"/>
+    <polygon points="936,400 1210,400 936,570" fill="url(#blazeLitL)"/>
+    <polygon points="1210,400 1210,570 1118,570 936,570" fill="url(#blazeDeepL)"/>
+    <polygon points="1210,400 1210,664 1118,570" fill="#CB3212"/>
+    <polygon points="1210,400 1396,586 1213,665 1210,570" fill="#FE741C"/>
+    <polygon points="1396,586 1396,734 1213,665" fill="#F85B0E"/>
+    <polygon points="1256,874 1396,1014 1232,1098 1138,1004" fill="#F5570D"/>
+    <polygon points="1256,874 1138,1004 1068,1004 1184,888" fill="#CB3212"/>
+    <polygon points="1396,1014 1396,1190 1232,1098" fill="#FE741C"/>
+    <polygon points="1396,1190 1214,1372 1134,1202 1232,1098" fill="url(#blazeLitL)"/>
+    <polygon points="706,1172 874,1004 874,1202 706,1372" fill="url(#blazeDeepL)"/>
+    <polygon points="874,1202 1134,1202 964,1372 706,1372" fill="#F85B0E"/>
+    <polygon points="1134,1202 1214,1372 964,1372" fill="#FE741C"/>
+    <polygon points="1396,586 1396,734 1126,1004 874,1004 1213,665" fill="url(#blazeCoreL)"/>
+    <polygon points="1126,1004 874,1004 706,1172 706,1372 874,1202 874,1004" fill="#E33D0B"/>
+    <polygon points="1396,586 1396,650 1042,1004 978,1004" fill="#FE741C" opacity="0.45"/>
+  </g>
+
+  <!-- Typography block (system-safe CSP-clean stacks) -->
+  <text x="348" y="88" font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, ui-monospace, monospace" font-size="15" font-weight="600" letter-spacing="3.5" fill="#E33D0B">// SOLO SYSTEMS ARCHITECT</text>
+  <text x="344" y="164" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, Arial, sans-serif" font-size="82" font-weight="900" letter-spacing="10" fill="#0D0E12">BA1Z3R</text>
+
+  <!-- Blaze horizon rule -->
+  <rect x="348" y="188" width="760" height="3" rx="1.5" fill="url(#blazeBarL)"/>
+
+  <!-- Domain subline & manifesto -->
+  <text x="348" y="226" font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, ui-monospace, monospace" font-size="15" font-weight="500" letter-spacing="1.6" fill="#3D444D">HARDWARE-INTEGRATED APPS  &#183;  AI AGENT TOOLING  &#183;  WORKFLOW AUTOMATION</text>
+  <text x="348" y="254" font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, ui-monospace, monospace" font-size="13" font-weight="500" letter-spacing="2" fill="#656D76">CUT THE BLAZE. BUILD THE ENGINE. OWN THE RUN.</text>
+</svg>
